@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>.heading {
+        text-align: center;
+        font-size: 4rem;
+        color: #333;
+        padding: 1rem;
+        margin: 2rem 0;
+        background: rgb(255, 51, 153, .05);
+    }
+
+    .heading span {
+        color: palevioletred;
+    }
+
+    .about .row {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+        flex-wrap: wrap;
+        padding: 2rem 0;
+        padding-bottom: 3rem;
+    }
+
+    .about .row .vcontain {
+        flex: 1 1 40rem;
+        position: relative;
+    }
+
+    .about .row .vcontain img {
+        width: 80%;
+        border: 1.5rem solid #fff;
+        border-radius: .5rem;
+        box-shadow: 0.5rem 1rem rgba(0, 0, 0, .1);
+        height: 80%;
+        object-fit: cover;
+        margin-left: 20px;
+    }
+
+    .about .row .vcontain h3 {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 3rem;
+        color: #333;
+        background: #fff;
+        width: 80%;
+        padding: 1rem 2rem;
+        text-align: center;
+
+    }
+
+    .about .row .conti {
+        flex: 1 1 40rem;
+    }
+
+    .about .row .conti h3 {
+        font-size: 3rem;
+        color: #333;
+    }
+
+    .about .row .conti p {
+        font-size: 1.5rem;
+        color: #2f2c2c;
+        padding: .5rem 0;
+        padding-top: 1rem;
+        line-height: 1.5rem;
+        margin-top: -20px;
+
+    }
+
+    /* icons section start */
+    .iconscontainer {
+        background: #f8f6f6;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+        padding-top: 5rem;
+        padding-bottom: 5rem;
+    }
+
+    .iconscontainer .icons {
+        background: #fff;
+        border: .1rem solid rgba(0, 0, 0, .1);
+        padding: 2rem;
+        display: flex;
+        align-items: center;
+        flex: 1 1 25rem;
+    }
+
+    .iconscontainer .icons img {
+        height: 5rem;
+        margin-right: 2rem;
+    }
+
+    .iconscontainer .icons h3 {
+        color: #333;
+        padding-bottom: .5rem;
+        font-size: 1.5rem;
+
+    }
+
+    .iconscontainer .icons span {
+        color: #555;
+
+        font-size: 1.3rem;
+    }
+     a {
+        text-decoration: none;
+      }
+    .button {
+        display: inline-block;
+
+        border-radius: 2rem;
+        background-color: #333;
+        color: #fff;
+        padding: .9rem 3.5rem;
+        cursor: pointer;
+        font-size: 1.5rem;
+    }
+
+    .button:hover {
+        background-color: rgb(215, 49, 101);
+    }
+    </style>
+<body>
+    <section class="about">
+        <h1 class="heading"> <span> About </span> Us </h1>
+        <div class="row">
+            <div class="vcontain">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIf-YB4Yq6M1wOVIjJINhJVzlS_13R_P9htQ&s"
+                    alt="">
+                <h3>Best Flower Sellers </h3>
+            </div>
+            <div class="conti">
+                <h3>Why Choose Us ?</h3>
+                <p>A flower cannot blossom without sunshine, and a man cannot live without love.If you look the right
+                    way, you can see that the whole world is a garden. Lorem, ipsum dolor sit amet consectetur
+                    adipisicing elit. Vero odit error, maxime neque et commodi in. Atque expedita tempore qui animi,
+                    incidunt molestiae voluptatem porro fugit sed officia culpa nihil?</p>
+                <p>Love is the flower you've got to let grow.</p>
+                <a href="#" class="button"> Learn More </a>
+            </div>
+        </div>
+    </section>
+    <!-- icons sections start -->
+    <section class="iconscontainer">
+
+        <div class="icons">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrem6lwxMEX6GDsriy3U_pFrZCx4365gnCtA&s"
+                alt="" height="150">
+            <div class="info">
+                <h3>Free Delivery</h3>
+                <span> On All Oreders</span>
+            </div>
+        </div>
+
+        <div class="icons">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3M89cFCw6NSEOeCjOfPxvQbXdpL2OQGS8Fw&s"
+                alt="" height="140px">
+            <div class="info">
+                <h3>10 Days Returns</h3>
+                <span> Money Back Gurantee</span>
+            </div>
+        </div>
+
+        <div class="icons">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXEILr97lAvWnOgrWPkWwlfvA54iz0iCcoXA&s"
+                alt="" height="140">
+            <div class="info">
+                <h3> Offer & Gifts</h3>
+                <span> On All Oreders</span>
+            </div>
+        </div>
+
+        <div class="icons">
+            <img src="data:image/png;base64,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"
+                alt="" height="140">
+            <div class="info">
+                <h3>Secure Payments</h3>
+                <span> Protect by Paypal</span>
+            </div>
+        </div>
+    </section>
+     
+</body>
+</html>

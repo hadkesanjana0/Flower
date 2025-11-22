@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/431cac82fc.js" crossorigin="anonymous"></script>
+</head>
+<style>
+    body {
+        margin: 0%;
+
+    }
+
+    html {
+        font-size: 62.5%;
+        scroll-behavior: smooth;
+        scroll-padding-top: 6rem;
+
+    }
+
+    header {
+        display: flex;
+        position: fixed;
+        align-items: center;
+
+        padding: 2rem 9%;
+        background-color: rgb(252, 252, 252);
+        top: 0%;
+        left: 0%;
+        right: 0%;
+        justify-content: space-between;
+        z-index: 1000;
+        box-shadow: 0 .5rem 1rem rgb(0, 0, 0, 0.1);
+
+
+    }
+
+    header .logo {
+        color: #333;
+        font-size: 3rem;
+        font-weight: bolder;
+    }
+
+    header .logo span {
+        color: rgb(247, 182, 193);
+        font-size: 3rem;
+        font-weight: bolder;
+    }
+
+    /* navbar */
+    header .navbar a {
+        font-size: 2rem;
+        color: #333;
+        padding: 0 1.5rem;
+
+    }
+
+
+
+    header .navbar a:hover {
+        color: pink;
+    }
+
+    header .icon a {
+        font-size: 2.5rem;
+        color: #333;
+        margin-left: 2rem;
+    }
+
+    header .icon a:hover {
+        color: pink;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+    /* togggl */
+    #toggle {
+        display: none;
+    }
+
+    header .fa-bars {
+        font-size: 3rem;
+        color: #333;
+        border-radius: .5rem;
+        padding: .5rem 1.5rem;
+        cursor: pointer;
+        border: solid rgb(0, 0, 0, .3);
+        display: none;
+    }
+
+    /* section */
+
+    section {
+        padding: 2rem 9%;
+
+    }
+
+    .home {
+        display: flex;
+        align-items: center;
+        min-height: 100vh;
+        background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQOLjxwShWVdeB1_OjVK2-XJuWDZWKfSSJzTYgiuVTkUikYDPTcQwedmwAGFFih07NScg&usqp=CAU")no-repeat;
+        background-position: center;
+        background-size: cover;
+
+
+    }
+
+    .home .content {
+        max-width: 50rem;
+    }
+
+    .home .content h3 {
+        font-size: 6rem;
+
+        color: #333;
+        margin-bottom: .1rem;
+    }
+
+    .home .content span {
+        font-size: 3.5rem;
+        color: rgb(202, 22, 52);
+
+
+
+
+    }
+
+    .home .content p {
+        font-size: 1.5rem;
+        color: #5d4c4c;
+        line-height: 1.5;
+        padding: 1rem 0;
+        margin-top: -0.5rem;
+    }
+
+    .button {
+        display: inline-block;
+
+        border-radius: 2rem;
+        background-color: #333;
+        color: #fff;
+        padding: .9rem 3.5rem;
+        cursor: pointer;
+        font-size: 1.5rem;
+    }
+
+    .button:hover {
+        background-color: rgb(215, 49, 101);
+    }
+
+    /* about section */
+    .heading {
+        text-align: center;
+        font-size: 4rem;
+        color: #333;
+        padding: 1rem;
+        margin: 2rem 0;
+        background: rgb(255, 51, 153, .05);
+    }
+
+    .heading span {
+        color: palevioletred;
+    }
+
+    .about .row {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+        flex-wrap: wrap;
+        padding: 2rem 0;
+        padding-bottom: 3rem;
+    }
+
+    .about .row .vcontain {
+        flex: 1 1 40rem;
+        position: relative;
+    }
+
+    .about .row .vcontain img {
+        width: 80%;
+        border: 1.5rem solid #fff;
+        border-radius: .5rem;
+        box-shadow: 0.5rem 1rem rgba(0, 0, 0, .1);
+        height: 80%;
+        object-fit: cover;
+        margin-left: 20px;
+    }
+
+    .about .row .vcontain h3 {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        font-size: 3rem;
+        color: #333;
+        background: #fff;
+        width: 80%;
+        padding: 1rem 2rem;
+        text-align: center;
+
+    }
+
+    .about .row .conti {
+        flex: 1 1 40rem;
+    }
+
+    .about .row .conti h3 {
+        font-size: 3rem;
+        color: #333;
+    }
+
+    .about .row .conti p {
+        font-size: 1.5rem;
+        color: #2f2c2c;
+        padding: .5rem 0;
+        padding-top: 1rem;
+        line-height: 1.5rem;
+        margin-top: -20px;
+
+    }
+
+    /* icons section start */
+    .iconscontainer {
+        background: #f8f6f6;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+        padding-top: 5rem;
+        padding-bottom: 5rem;
+    }
+
+    .iconscontainer .icons {
+        background: #fff;
+        border: .1rem solid rgba(0, 0, 0, .1);
+        padding: 2rem;
+        display: flex;
+        align-items: center;
+        flex: 1 1 25rem;
+    }
+
+    .iconscontainer .icons img {
+        height: 5rem;
+        margin-right: 2rem;
+    }
+
+    .iconscontainer .icons h3 {
+        color: #333;
+        padding-bottom: .5rem;
+        font-size: 1.5rem;
+
+    }
+
+    .iconscontainer .icons span {
+        color: #555;
+
+        font-size: 1.3rem;
+    }
+
+
+
+    /* product */
+    .products .box-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4rem;
+    }
+
+    .products .box-container .box {
+        flex: 1 1 30rem;
+        box-shadow: 0 .5rem 1.5rem 1rem rgb(233, 223, 223);
+
+        border: .2rem solid rgb(222, 214, 214);
+        position: relative;
+        border-radius: 2rem;
+    }
+
+    .products .box-container .box .discount {
+        position: absolute;
+        top: 1em;
+        left: 1rem;
+        padding: .8rem 1rem;
+        font-size: 2rem;
+        color: rgb(238, 15, 134);
+        background: rgba (255, 51, 153, .05);
+        z-index: 1;
+        background-color: rgba(255, 152, 186, 0.466);
+
+    }
+
+    .products .box-container .box .image {
+        position: relative;
+        text-align: center;
+        padding-top: 2rem;
+        overflow: hidden;
+    }
+
+    .products .box-container .box .image img {
+        height: 25rem;
+    }
+
+    .products .box-container .box:hover .image img {
+        transform: scale(1.1);
+    }
+
+    .products .box-container .box:hover .image .ico {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        display: flex;
+
+    }
+
+    .products .box-container .box:hover .image .ico a {
+
+        height: 5rem;
+        line-height: 5rem;
+        font-size: 2rem;
+        width: 50%;
+        background: rgb(163, 45, 84);
+        color: #fff;
+    }
+
+    .products .box-container .box:hover .image .ico .cart-btn {
+        border-left: .1rem solid #fff7;
+        border-right: .1rem solid #fff7;
+        width: 100%;
+    }
+
+    .products .box-container .box:hover .image .ico a:hover {
+        background: #333;
+    }
+
+    .products .box-container .box .contentss {
+        padding: 2rem;
+        text-align: center;
+    }
+
+    .products .box-container .box .contentss h3 {
+        font-size: 2.5rem;
+        color: #333;
+        margin-top: -5px;
+    }
+
+    .products .box-container .box .contentss .price {
+        font-size: 2.0rem;
+        color: rgb(182, 44, 67);
+        font-weight: bolder;
+        margin-top: -15px;
+    }
+
+    .products .box-container .box .contentss .price span {
+        font-size: 1.5rem;
+        color: #999;
+        font-weight: lighter;
+        text-decoration: line-through;
+
+
+    }
+
+    .box-cont {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+    }
+
+    .box-cont .bo {
+        flex: 1 1 30rem;
+        box-shadow: 0 .5rem 1.5rem rgba(0, 0, 0, .1);
+        ;
+        border-radius: 20px;
+        padding: 3rem 2rem;
+        position: relative;
+        border: .3rem solid rgba(0, 0, 0, .1);
+    }
+
+    .bo .fa-quote-right {
+        position: absolute;
+        bottom: 3rem;
+        right: 3rem;
+        font-size: 5rem;
+        color: #eee;
+
+    }
+
+    .box-cont .bo .user {
+        display: flex;
+        align-items: center;
+        padding-top: 2rem;
+    }
+
+    .box-cont .bo .stars {
+        color: rgb(196, 66, 109);
+        font-size: 2rem;
+
+    }
+
+    .box-cont .bo p {
+        color: #999;
+        font-size: 1.5rem;
+        line-height: 1.5rem;
+        padding-top: 1rem;
+    }
+
+    .box-cont .bo img {
+        height: 6rem;
+        width: 6rem;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-right: 1rem;
+    }
+
+    .box-cont .bo .user-info h3 {
+        font-size: 2rem;
+        color: #333;
+
+    }
+
+    .user-info span {
+        font-size: 1.5rem;
+        color: #999;
+
+
+
+    }
+
+    /* end */
+    .contact .row {
+        display: flex;
+        flex: wrap-reverse;
+        gap: 1.5rem;
+        align-items: center;
+
+    }
+
+    .contact .row form {
+        flex: 1 1 40rem;
+        padding: 2rem 2.5rem;
+        box-shadow: 0 .5rem 1.5rem rgba(0, 0, 0, .1);
+        border: .2rem solid rgba(0, 0, 0, .1);
+        background: #fff;
+        border-radius: .5rem;
+
+
+
+    }
+
+
+
+
+    .contact .row .imag {
+        flex: 1 1 40rem;
+    }
+
+
+    .contact .row .imag img {
+        width: 100%;
+    }
+
+    .contact .row form .boxi {
+
+        font-size: 1.7rem;
+        color: #333;
+        text-transform: none;
+        border: .2rem solid rgba(0, 0, 0, .1);
+        border-radius: .5rem;
+
+        margin: .7rem 0;
+        width: 100%;
+
+    }
+
+    .contact .row form .boxi:focus {
+        background-color: rgb(236, 231, 233);
+
+
+    }
+
+    .contact .row form textarea {
+        height: 15rem;
+        resize: none;
+    }
+
+    /*footEr */
+    .footer .box-container {
+      display: flex; 
+      flex-wrap: wrap; 
+      gap: 1.5rem;
+      background-color: #fdfdfd;
+    }
+
+  .footer .box-container .box{
+    flex: 1 1 25rem;
+
+  }
+ .footer .box-container .box h3{
+    color: #333;
+    font-size: 2.5rem;
+  padding: 1.5rem 0;
+    
+  }
+   .footer .box-container .box a{
+   display: block;
+   color: #383333;
+     padding: 1.5rem 0;
+  }
+  
+ .footer .box-container .box a:hover{
+   color: rgb(185, 45, 92);
+    text-decoration: underline;
+  }
+
+
+
+    /* media query */
+    @media (max-width:991px) {
+        html {
+            font-size: 55%;
+
+        }
+
+        header {
+            padding: 2rem;
+        }
+
+        section {
+            padding: 2rem;
+        }
+
+        .home {
+            background-position: left;
+        }
+
+
+    }
+
+
+    @media (max-width:700px) {
+
+        header .fa-bars {
+            display: block;
+        }
+
+        .navbar {
+
+            position: absolute;
+            top: 100%;
+            left: 0%;
+            right: 0%;
+            background: #eee;
+            border-top: .1rem solid rgb(0, 0, 0, .1);
+            clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+            transition: clip-path 0.5s ease;
+            overflow: hidden;
+        }
+
+        #toggle:checked~.navbar {
+            clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+
+        }
+
+        .navbar a {
+            margin: 2rem;
+            padding: 2rem;
+            background: #fff;
+            border-top: .1rem solid rgb(0, 0, 0, .1);
+            display: block;
+
+        }
+
+        .home .contain h3 {
+            font-size: 5rem;
+        }
+
+        .home .content span {
+            font-size: 2.5rem;
+        }
+
+
+        /* about */
+        .iconscontainer .icons h3 {
+
+            font-size: 2rem;
+
+        }
+
+        .iconscontainer .icons span {
+
+
+            font-size: 1.7rem;
+        }
+
+
+
+
+    }
+
+    @media (max-width:400px) {
+        html {
+            font-size: 54%;
+
+        }
+
+        .heading {
+            font-size: 3rem;
+
+        }
+    }
+</style>
+
+<body>
+    <!-- header -->
+    <header>
+        <input type="checkbox" name="" id="toggle">
+        <label for="toggle" class="fa-solid fa-bars"></label>
+        <!-- hahh -->
+        <a href="lojo" class="logo"> Flower <span>.</span></a>
+        <nav class="navbar">
+            <a href="#">Home</a>
+            <a href="abo.htm">About</a>
+            <a href="#">Product</a>
+            <a href="#">Contact</a>
+            <a href="#">Review</a>
+        </nav>
+        <div class="icon">
+            <a href="s" class="heart"><i class="fa-solid fa-heart"></i></a>
+
+            <a href="s" class="cart"><i class="fa-solid fa-cart-shopping"></i></a>
+            <a href="s" class="user"><i class="fa-solid fa-user"></i></a>
+
+        </div>
+    </header>
+    <!-- next section -->
+
+
+    <section class="home">
+        <div class="content">
+            <h3>Fresh Flower</h3>
+            <span>Natural & Beautiful flower </span>
+            <p>
+                Aesthetically appealing to the eye, these flower arrangements mark the strength of a bond, bring out the
+                butterfly-blushed smile of an 18-year-old girl, highlight the rouge on a mother’s face when she hears
+                from her distant son. </p>
+            <a href="#" class="button"> Shop Now </a>
+        </div>
+    </section>
+    <!-- about section -->
+    <section class="about">
+        <h1 class="heading"> <span> About </span> Us </h1>
+        <div class="row">
+            <div class="vcontain">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIf-YB4Yq6M1wOVIjJINhJVzlS_13R_P9htQ&s"
+                    alt="">
+                <h3>Best Flower Sellers </h3>
+            </div>
+            <div class="conti">
+                <h3>Why Choose Us ?</h3>
+                <p>A flower cannot blossom without sunshine, and a man cannot live without love.If you look the right
+                    way, you can see that the whole world is a garden. Lorem, ipsum dolor sit amet consectetur
+                    adipisicing elit. Vero odit error, maxime neque et commodi in. Atque expedita tempore qui animi,
+                    incidunt molestiae voluptatem porro fugit sed officia culpa nihil?</p>
+                <p>Love is the flower you've got to let grow.</p>
+                <a href="#" class="button"> Learn More </a>
+            </div>
+        </div>
+    </section>
+    <!-- icons sections start -->
+    <section class="iconscontainer">
+
+        <div class="icons">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrem6lwxMEX6GDsriy3U_pFrZCx4365gnCtA&s"
+                alt="" height="150">
+            <div class="info">
+                <h3>Free Delivery</h3>
+                <span> On All Oreders</span>
+            </div>
+        </div>
+
+        <div class="icons">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3M89cFCw6NSEOeCjOfPxvQbXdpL2OQGS8Fw&s"
+                alt="" height="140px">
+            <div class="info">
+                <h3>10 Days Returns</h3>
+                <span> Money Back Gurantee</span>
+            </div>
+        </div>
+
+        <div class="icons">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXEILr97lAvWnOgrWPkWwlfvA54iz0iCcoXA&s"
+                alt="" height="140">
+            <div class="info">
+                <h3> Offer & Gifts</h3>
+                <span> On All Oreders</span>
+            </div>
+        </div>
+
+        <div class="icons">
+            <img src="data:image/png;base64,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"
+                alt="" height="140">
+            <div class="info">
+                <h3>Secure Payments</h3>
+                <span> Protect by Paypal</span>
+            </div>
+        </div>
+    </section>
+    <!-- product section -->
+    <section class="products">
+
+        <h1 class="heading">Latest <span>Products</span></h1>
+        <div class="box-container">
+            <!-- box -->
+            <div class="box">
+                <span class="discount">-10%</span>
+                <div class="image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3AoXVHTo-Z8n9U8EkRCzuA-Q84JA4qvIH7yBo4C1pKJIurHt8UKOAM_eTtgknE2G1zCU&usqp=CAU"
+                        alt="">
+                    <div class="ico">
+                        <a href="#" class="fas fa-heart"></a>
+                        <a href="#" class="cart-btn">Add To Cart</a>
+                        <a href="#" class="fas fa-share"></a>
+                    </div>
+                </div>
+                <div class="contentss">
+                    <h3>Flower Pot</h3>
+                    <div class="price"> $12.99 <span>$1.995.</span></div>
+                </div>
+            </div>
+            <!-- 2 -->
+            <div class="box">
+                <span class="discount">-15%</span>
+                <div class="image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIMC0g3fpGpQ-S6N_KPA-RMSTUghbTqrRXC8WdsETAISQrWE9fPqFVyeeWlDdH6BQQZQo&usqp=CAU"
+                        alt="">
+                    <div class="ico">
+                        <a href="#" class="fas fa-heart"></a>
+                        <a href="#" class="cart-btn">Add To Cart</a>
+                        <a href="#" class="fas fa-share"></a>
+                    </div>
+                </div>
+                <div class="contentss">
+                    <h3>Flower Pot</h3>
+                    <div class="price"> $12.99 <span>$1.995.</span></div>
+                </div>
+            </div>
+            <!-- 3 -->
+            <div class="box">
+                <span class="discount">-20%</span>
+                <div class="image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQux2NwJKSkslLOruZQAElYZZGcaZzRg4TYgegE6xSz5iYUwpMH3NBxjCarRNPZ6rCt_08&usqp=CAU"
+                        alt="">
+                    <div class="ico">
+                        <a href="#" class="fas fa-heart"></a>
+                        <a href="#" class="cart-btn">Add To Cart</a>
+                        <a href="#" class="fas fa-share"></a>
+                    </div>
+                </div>
+                <div class="contentss">
+                    <h3>Flower Pot</h3>
+                    <div class="price"> $12.99 <span>$1.995.</span></div>
+                </div>
+            </div>
+            <!-- 4 -->
+            <div class="box">
+                <span class="discount">-5%</span>
+                <div class="image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt7F1nZ0P8jgm7DrlCWoSvXmAkMP7Shba-d8LtytDUFSAZnXeoirEtyiMi7r5z-rud-eg&usqp=CAU"
+                        alt="">
+                    <div class="ico">
+                        <a href="#" class="fas fa-heart"></a>
+                        <a href="#" class="cart-btn">Add To Cart</a>
+                        <a href="#" class="fas fa-share"></a>
+                    </div>
+                </div>
+                <div class="contentss">
+                    <h3>Flower Pot</h3>
+                    <div class="price"> $12.99 <span>$1.995.</span></div>
+                </div>
+            </div>
+            <!-- 5 -->
+            <div class="box">
+                <span class="discount">-17%</span>
+                <div class="image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxa57_f3QItHmSg-YfVbNqtwv8xFR6zpTJZ88ijIr5dCRphvjArJNNSo_WPR9frDHBNOI&usqp=CAU"
+                        alt="">
+                    <div class="ico">
+                        <a href="#" class="fas fa-heart"></a>
+                        <a href="#" class="cart-btn">Add To Cart</a>
+                        <a href="#" class="fas fa-share"></a>
+                    </div>
+                </div>
+                <div class="contentss">
+                    <h3>Flower Pot</h3>
+                    <div class="price"> $12.99 <span>$1.995.</span></div>
+                </div>
+            </div>
+            <!-- 6 -->
+            <div class="box">
+                <span class="discount">-9%</span>
+                <div class="image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfLmq5Zv0lyVKVFr6fz7-p8GpV0YJvZv2w8GQDvEcWKB1llzUk8gXJ3LfGYrrP99Rpmx4&usqp=CAU"
+                        alt="">
+                    <div class="ico">
+                        <a href="#" class="fas fa-heart"></a>
+                        <a href="#" class="cart-btn">Add To Cart</a>
+                        <a href="#" class="fas fa-share"></a>
+                    </div>
+                </div>
+                <div class="contentss">
+                    <h3>Flower Pot</h3>
+                    <div class="price"> $12.99 <span>$1.995.</span></div>
+                </div>
+            </div>
+            <!-- 7 -->
+            <div class="box">
+                <span class="discount">-25%</span>
+                <div class="image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8tDo2y4uKU4mrnhzg2-fEEZ6x8kMA4iFI9bV9pcMEg5yn5AUFfBRqtGVm6L_rZ6p09NY&usqp=CAU"
+                        alt="">
+                    <div class="ico">
+                        <a href="#" class="fas fa-heart"></a>
+                        <a href="#" class="cart-btn">Add To Cart</a>
+                        <a href="#" class="fas fa-share"></a>
+                    </div>
+                </div>
+                <div class="contentss">
+                    <h3>Flower Pot</h3>
+                    <div class="price"> $12.99 <span>$1.995.</span></div>
+                </div>
+            </div>
+            <!-- 8 -->
+            <div class="box">
+                <span class="discount">-22%</span>
+                <div class="image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBJE9JoG0AhygOXiJQlGV9HtE1wl2KeduXrLRojnnrmw2WyXWDV9zOPYxScz4WLx5dlNo&usqp=CAU"
+                        alt="">
+                    <div class="ico">
+                        <a href="#" class="fas fa-heart"></a>
+                        <a href="#" class="cart-btn">Add To Cart</a>
+                        <a href="#" class="fas fa-share"></a>
+                    </div>
+                </div>
+                <div class="contentss">
+                    <h3>Flower Pot</h3>
+                    <div class="price"> $12.99 <span>$1.995.</span></div>
+                </div>
+            </div>
+            <!-- 9 -->
+            <div class="box">
+                <span class="discount">-20%</span>
+                <div class="image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYt8VRJDf7pK7zCynokCp45v-8yInlRy4gnviNTuwrAWjkYWcrERnxRd1NuLSqHIvQZZ4&usqp=CAU"
+                        alt="">
+                    <div class="ico">
+                        <a href="#" class="fas fa-heart"></a>
+                        <a href="#" class="cart-btn">Add To Cart</a>
+                        <a href="#" class="fas fa-share"></a>
+                    </div>
+                </div>
+                <div class="contentss">
+                    <h3>Flower Pot</h3>
+                    <div class="price"> $12.99 <span>$1.995.</span></div>
+                </div>
+            </div>
+
+
+
+        </div>
+
+
+
+    </section>
+
+    <!-- end part -->
+    <section class="Review" id="Review">
+        <h1 class="heading"> Customer's <span> Review</span></h1>
+        <div class="box-cont">
+
+            <div class="bo">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus aut aspernatur sapiente quis optio
+                    temporibus explicabo debitis voluptates unde tempora iste numquam, iusto accusamus earum nam
+                    aliquid. Necessitatibus, quos provident.</p>
+                <div class="user">
+                    <img src="https://plus.unsplash.com/premium_photo-1682144187125-b55e638cf286?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE3fHx8ZW58MHx8fHx8"
+                        alt="">
+                    <div class="user-info">
+                        <h3>Shan Deo <br> Happy Customer</h3>
+
+                    </div>
+                </div>
+                <span class="fas fa-quote-right"></span>
+            </div>
+            <!-- 2 -->
+            <div class="bo">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus aut aspernatur sapiente quis optio
+                    temporibus explicabo debitis voluptates unde tempora iste numquam, iusto accusamus earum nam
+                    aliquid. Necessitatibus, quos provident.</p>
+                <div class="user">
+                    <img src="data:image/jpeg;base64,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"
+                        alt="" height="250px">
+                    <div class="user-info">
+                        <h3>Isha Deo <br> Happy Customer</h3>
+
+                    </div>
+                </div>
+                <span class="fas fa-quote-right"></span>
+            </div>
+            <!-- 3 -->
+            <div class="bo">
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus aut aspernatur sapiente quis optio
+                    temporibus explicabo debitis voluptates unde tempora iste numquam, iusto accusamus earum nam
+                    aliquid. Necessitatibus, quos provident.</p>
+                <div class="user">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2SjBvQ7YIoNKkzrVF7vQj110TqkFCLp0q_A&s"
+                        alt="" height="250px">
+                    <div class="user-info">
+                        <h3>Sham Deo <br> Happy Customer</h3>
+
+                    </div>
+                </div>
+                <span class="fas fa-quote-right"></span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- contact section -->
+
+    <section class="contact">
+        <h1 class="heading"><span> Contact</span> Us</h1>
+        <div class="row">
+            <form action="">
+                <input type="text" placeholder="Name" class="boxi"><br><br>
+                <input type="text" placeholder="Email" class="boxi"><br><br>
+                <input type="number" placeholder="Number" class="boxi"><br><br>
+                <textarea name="" id="" class="boxi" placeholder="Message" cols="30" rows="10"></textarea><br><br>
+                <input type="submit" value="send message" class="button">
+
+            </form>
+            <div class="imag">
+                <img src="https://static.vecteezy.com/system/resources/previews/065/756/716/non_2x/simple-3d-indoor-plant-watering-activity-illustration-for-kids-png.png"
+                    alt="">
+            </div>
+        </div>
+
+    </section>
+
+
+
+    </section>
+    <!-- footer  -->
+    <section class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>Quick Links</h3>
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Products</a>
+                <a href="#">Review</a>
+                <a href="#">Contact</a>
+            </div>
+
+            <div class="box">
+                <h3>Extra Links</h3>
+                <a href="#">My Account</a>
+                <a href="#"> My Order</a>
+                <a href="#"> My Favorite</a>
+            </div>
+
+            <div class="box">
+                <h3>Locations</h3>
+                <a href="#">India</a>
+                <a href="#">USA</a>
+                <a href="#">Japan</a>
+                <a href="#">France</a>
+
+            </div>
+            <div class="box">
+                <h3>Contact Info</h3>
+                <a href="#">+123-456-7890</a>
+                <a href="#">example@gmail.com</a>
+                <a href="#">Mumbai, India - 400104</a>
+                <a href="#">France</a>
+
+            </div>
+        </div>
+
+    </section>
+</body>
+
+</html>
